@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cabinet Dentaire N. Zerdani — Saïd Hamdine, Alger</title>
+  <meta name="description" content="Cabinet dentaire N. Zerdani à Saïd Hamdine, Alger — implants, orthodontie, blanchiment, détartage. Prenez RDV en ligne." />
+  <meta name="theme-color" content="#0b6b9b" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#"><img src="assets/logo.svg" alt="N. Zerdani" /> <span>Cabinet N. Zerdani</span></a>
+      <nav>
+        <a href="#about">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-cta" href="#contact">Prendre RDV</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Votre sourire. <span>Notre priorité.</span></h1>
+          <p>Cabinet Dentaire <strong>N. Zerdani</strong> — Saïd Hamdine, Alger. Soins modernes : implants, orthodontie, blanchiment.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Prendre RDV</a>
+            <a class="btn btn-ghost" href="#services">Nos Services</a>
+          </div>
+
+          <ul class="trust">
+            <li>Équipement moderne</li>
+            <li>Stérilisation certifiée</li>
+            <li>Consultation offerte</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="tooth-wrap">
+            <svg viewBox="0 0 200 200">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                  <stop offset="0" stop-color="#c9f1ff"/>
+                  <stop offset="1" stop-color="#94d4ef"/>
+                </linearGradient>
+              </defs>
+              <path fill="url(#g1)" stroke="#e6f7fb" stroke-width="2"
+                d="M98 12c12 0 24 7 30 16 6 9 6 20 4 30 -2 10 -6 18 -8 25s-2 12 2 18 8 16 8 24c0 14-12 16-22 16 -10 0-12-6-20-6 -8 0-10 6-20 6 -10 0-22-2-22-16 0-8 4-18 8-24 4-6 4-12 2-18s-6-15-8-25c-2-10-2-21 4-30 6-9 18-16 30-16z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container split">
+        <div>
+          <h2>À propos du cabinet</h2>
+          <p>Le Cabinet N. Zerdani propose des soins modernes, personnalisés et sécurisés.</p>
+          <ul>
+            <li>Technologies avancées</li>
+            <li>Radiologie numérique</li>
+            <li>Suivi professionnel</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="assets/hero.jpg" alt="Cabinet dentaire" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Nos services</h2>
+        <p class="lead">Traitements modernes adaptés à chaque patient.</p>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Implants dentaires</h3>
+            <p>Remplacement durable et naturel.</p>
+          </div>
+
+          <div class="card">
+            <h3>Orthodontie</h3>
+            <p>Appareils fixes & Invisalign.</p>
+          </div>
+
+          <div class="card">
+            <h3>Blanchiment</h3>
+            <p>Sourire éclatant sans risque.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>Avant / Après</h2>
+        <div class="gallery-grid">
+          <img src="assets/gallery1.jpg" alt="">
+          <img src="assets/gallery2.jpg" alt="">
+          <img src="assets/gallery3.jpg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+
+        <!-- MAP + INFO -->
+        <div>
+          <h2>Contact & Rendez-vous</h2>
+          <p>Adresse : Saïd Hamdine, Alger</p>
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18..." loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <!-- NETLIFY FORM -->
+        <form name="contact" method="POST" data-netlify="true" class="contact-form">
+          <input type="hidden" name="form-name" value="contact">
+
+          <label>
+            <input name="name" type="text" placeholder="Votre nom" required>
+          </label>
+
+          <label>
+            <input name="email" type="email" placeholder="Votre email" required>
+          </label>
+
+          <label>
+            <input name="phone" type="tel" placeholder="Téléphone">
+          </label>
+
+          <label>
+            <textarea name="message" rows="5" placeholder="Message / raison du RDV"></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> Cabinet N. Zerdani</div>
+      <div><a href="#">Facebook</a> • <a href="#">Instagram</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from(".hero-left h1", {y:30, opacity:0, duration:1});
+    gsap.from(".hero-left p", {y:20, opacity:0, duration:1, delay:0.2});
+    gsap.from(".hero-actions", {y:20, opacity:0, duration:0.8, delay:0.4});
+    gsap.from(".trust li", {x:-20, opacity:0, stagger:0.1, delay:0.5});
+  </script>
+
+</body>
+</html>
